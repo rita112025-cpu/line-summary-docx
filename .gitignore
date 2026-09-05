@@ -1,0 +1,33 @@
+# Python virtual environments and local interpreter state
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-temp/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Generated reports and local smoke-test output
+output/*
+!output/.gitkeep
+*.docx
+
+# Windows and editor metadata
+Thumbs.db
+Desktop.ini
+.vscode/
+*.swp
+*.swo
